@@ -1,0 +1,1 @@
+Technical description of the Flasher software to be added here by Blaž Cegnar.
